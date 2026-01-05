@@ -1,0 +1,30 @@
+{
+    "name": "tumi_training",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "keywords": [
+        "TuMi"
+    ],
+    "homepage": "https://github.com/BIDOAN/TuMi_Traning#readme",
+    "bugs": {
+        "url": "https://github.com/BIDOAN/TuMi_Traning/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/BIDOAN/TuMi_Traning.git"
+    },
+    "license": "ISC",
+    "author": "HungDoan",
+    "type": "commonjs",
+    "scripts": {
+        "start": "nodemon --inspect index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "express": "^5.2.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.11"
+    }
+}
